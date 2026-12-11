@@ -106,3 +106,7 @@ A: Yes, if you manage to pass I'll keep your grade for *up to two years* (not lo
 * threadexio
 * tr1lon
 * deathwish24
+
+---
+
+[Τμήμα Πληροφορικής και Τηλεπικοινωνιών](https://di.uoa.gr/), Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών
